@@ -14,4 +14,5 @@
 	* [Terralith](https://www.planetminecraft.com/data-pack/terralith-overworld-evolved-100-biomes-caves-and-more/)
 	* [Terratonic](https://modrinth.com/datapack/terratonic)
 	* [Incendium](https://www.planetminecraft.com/data-pack/incendium-nether-expansion/)
+	* [Stellarity](https://modrinth.com/datapack/stellarity)
 * ### [Механики](google.com)

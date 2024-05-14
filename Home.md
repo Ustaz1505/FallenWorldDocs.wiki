@@ -12,6 +12,6 @@
 
 * ### [Генерация мира](google.com)
 	* [Terralith](https://www.planetminecraft.com/data-pack/terralith-overworld-evolved-100-biomes-caves-and-more/)
-	* [Terratonic](google.com)
+	* [Terratonic](https://modrinth.com/datapack/terratonic)
 	* [Incendium](google.com)
 * ### [Механики](google.com)

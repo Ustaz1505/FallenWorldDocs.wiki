@@ -11,7 +11,7 @@
 	* [More Amethyst Recipes](google.com)
 
 * ### [Генерация мира](google.com)
-	* [Terralith](google.com)
+	* [Terralith](Terralith)
 	* [Incendium](google.com)
 	* [Terratonic](google.com)
 * ### [Механики](google.com)

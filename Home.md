@@ -11,7 +11,7 @@
 	* [More Amethyst Recipes](google.com)
 
 * ### [Генерация мира](google.com)
-	* [Terralith](Terralith)
+	* [Terralith](https://www.planetminecraft.com/data-pack/terralith-overworld-evolved-100-biomes-caves-and-more/)
 	* [Terratonic](google.com)
 	* [Incendium](google.com)
 * ### [Механики](google.com)
